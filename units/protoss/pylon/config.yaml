@@ -1,5 +1,8 @@
 unit:
-  name: "Pylon"
+  name: "Pylon (Khalai)"
+  mode_group: "Pylon"
+  mode_label: "Khalai"
+  mode_order: 1
   role: "Structure, Tactician"
   description: "WARP FIELD GENERATOR"
 regular_abilities:

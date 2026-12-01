@@ -216,6 +216,23 @@ window.AUDIO_REGISTRY = {
                                                                "units/protoss/pylon/deploy/Protoss_BuildingWarpStart0.ogg?v=e7eaac78-111816"
                                                            ]
                                             },
+                                  "pylon_taldarim":  {
+                                                         "death":  [
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge0.ogg?v=7eea1cd9-45410",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge1.ogg?v=addaf4d6-46900",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge2.ogg?v=09642f3d-39937",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge3.ogg?v=ae006543-41438",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge4.ogg?v=ebb4e622-39602",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge5.ogg?v=b2251cdf-41234",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge6.ogg?v=63e2ca83-49606",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge7.ogg?v=8df35ea5-43409",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge8.ogg?v=699fb243-40980",
+                                                                       "units/protoss/pylon_taldarim/death/Protoss_ExplosionLarge9.ogg?v=ef73f0ed-51074"
+                                                                   ],
+                                                         "deploy":  [
+                                                                        "units/protoss/pylon_taldarim/deploy/Protoss_BuildingWarpStart0.ogg?v=e7eaac78-111816"
+                                                                    ]
+                                                     },
                                   "sentry":  {
                                                  "attack":  [
                                                                 "units/protoss/sentry/attack/weapon.ogg?v=42baae4e-39476"
@@ -1720,7 +1737,10 @@ window.AUDIO_REGISTRY = {
                                                      },
                                         "pylon":  {
                                                       "unit":  {
-                                                                   "name":  "Pylon",
+                                                                   "name":  "Pylon (Khalai)",
+                                                                   "mode_group":  "Pylon",
+                                                                   "mode_label":  "Khalai",
+                                                                   "mode_order":  "1",
                                                                    "role":  "Structure, Tactician",
                                                                    "description":  "WARP FIELD GENERATOR"
                                                                },
@@ -1740,6 +1760,31 @@ window.AUDIO_REGISTRY = {
 
                                                                                }
                                                   },
+                                        "pylon_taldarim":  {
+                                                               "unit":  {
+                                                                            "name":  "Pylon (Tal\u0027darim)",
+                                                                            "mode_group":  "Pylon",
+                                                                            "mode_label":  "Tal\u0027darim",
+                                                                            "mode_order":  "2",
+                                                                            "role":  "Structure, Tactician",
+                                                                            "description":  "WARP FIELD GENERATOR"
+                                                                        },
+                                                               "regular_abilities":  {
+                                                                                         "deploy":  {
+                                                                                                        "sound_sources":  [
+                                                                                                                              "deploy"
+                                                                                                                          ]
+                                                                                                    },
+                                                                                         "destroyed":  {
+                                                                                                           "sound_sources":  [
+                                                                                                                                 "death"
+                                                                                                                             ]
+                                                                                                       }
+                                                                                     },
+                                                               "additional_abilities":  {
+
+                                                                                        }
+                                                           },
                                         "sentry":  {
                                                        "unit":  {
                                                                     "name":  "Sentry",

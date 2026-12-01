@@ -1,0 +1,19 @@
+unit:
+  name: "Pylon (Tal'darim)"
+  mode_group: "Pylon"
+  mode_label: "Tal'darim"
+  mode_order: 2
+  role: "Structure, Tactician"
+  description: "WARP FIELD GENERATOR"
+regular_abilities:
+  deploy:
+    sound_sources: [deploy]
+  destroyed:
+    sound_sources: [death]
+additional_abilities:
+  # TODO pylon_overcharge: Co-op Alarak/Tal'darim Pylon ability.
+  #   Extract the Pylon Overcharge sound from SC2 Co-op (via CascView) and place it in pylon_overcharge/.
+  #   Then uncomment this ability:
+  #   pylon_overcharge:
+  #     sound_sources: [pylon_overcharge]
+  {}
