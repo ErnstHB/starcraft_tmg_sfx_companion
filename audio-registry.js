@@ -231,7 +231,17 @@ window.AUDIO_REGISTRY = {
                                                                    ],
                                                          "deploy":  [
                                                                         "units/protoss/pylon_taldarim/deploy/Protoss_BuildingWarpStart0.ogg?v=e7eaac78-111816"
-                                                                    ]
+                                                                    ],
+                                                         "pylon_overcharge":  [
+                                                                                  "units/protoss/pylon_taldarim/pylon_overcharge/alarakcommander_structureovercharge00.ogg?v=761a7267-37301",
+                                                                                  "units/protoss/pylon_taldarim/pylon_overcharge/alarakcommander_structureovercharge01.ogg?v=8e0e0b81-51286",
+                                                                                  "units/protoss/pylon_taldarim/pylon_overcharge/alarakcommander_structureovercharge02.ogg?v=e8f495ca-53887",
+                                                                                  "units/protoss/pylon_taldarim/pylon_overcharge/alarakcommander_structureovercharge03.ogg?v=1c1f3451-44619",
+                                                                                  "units/protoss/pylon_taldarim/pylon_overcharge/alarakcommander_structureovercharge04.ogg?v=da896774-41661"
+                                                                              ],
+                                                         "pylon_overchargeFX":  [
+                                                                                    "units/protoss/pylon_taldarim/pylon_overchargeFX/phofir00.ogg?v=b1c137c7-10361"
+                                                                                ]
                                                      },
                                   "sentry":  {
                                                  "attack":  [
@@ -1782,7 +1792,17 @@ window.AUDIO_REGISTRY = {
                                                                                                        }
                                                                                      },
                                                                "additional_abilities":  {
-
+                                                                                            "pylon_overcharge":  {
+                                                                                                                     "sound_sources":  [
+                                                                                                                                           "pylon_overcharge",
+                                                                                                                                           "pylon_overchargeFX"
+                                                                                                                                       ],
+                                                                                                                     "playback":  "sequential",
+                                                                                                                     "overlap_sources":  [
+                                                                                                                                             "pylon_overchargeFX"
+                                                                                                                                         ],
+                                                                                                                     "overlap_seconds":  2
+                                                                                                                 }
                                                                                         }
                                                            },
                                         "sentry":  {

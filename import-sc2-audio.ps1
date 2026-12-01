@@ -73,6 +73,14 @@ $importMap = @(
     @{ target = 'terran/firebat/attackFX'; patterns = @('*\mods\liberty.sc2mod\base.sc2assets\assets\sounds\terran\firebat\firebat_attacklaunch?.wav') }  # flamethrower burst, played with the voice
     # Fire Wall: the StarCraft I "building on fire" sounds (staged by hand in tmp_assets\SC1), used on both banks, picked at random.
     @{ target = 'terran/firebat/fire_wall'; patterns = @('*\SC1\bldg\onfirlrg.wav', '*\SC1\sounds\onfirsml.wav') }
+
+    # --- Protoss Tal'darim Pylon (TMG wave 4) ---
+    # Pylon Overcharge: the Co-op Alarak commander's "Structure Overcharge" voice lines (the ability is his), followed by a
+    # cannon shot as the "shooting" effect. The real Overcharge effect is not extracted (only enUS voice was), so the SC1
+    # Photon Cannon fire sound (phofir00, picked by file name, not auditioned) is a placeholder. Replace it with the SC2
+    # Photon Cannon attack sound (liberty.sc2mod\base.sc2assets\assets\sounds\protoss\photoncannon?) once it is extracted.
+    @{ target = 'protoss/pylon_taldarim/pylon_overcharge'; patterns = @('*\campaigns\void.sc2campaign\enus.sc2assets\localizeddata\sounds\vo\alarakcommander_structureovercharge??.ogg') }
+    @{ target = 'protoss/pylon_taldarim/pylon_overchargeFX'; patterns = @('*\SC1\weapons\phofir00.wav') }
 )
 
 # --- Terran Nova (TMG wave 3) ---

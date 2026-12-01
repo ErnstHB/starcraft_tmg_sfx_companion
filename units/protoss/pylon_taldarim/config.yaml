@@ -11,9 +11,12 @@ regular_abilities:
   destroyed:
     sound_sources: [death]
 additional_abilities:
-  # TODO pylon_overcharge: Co-op Alarak/Tal'darim Pylon ability.
-  #   Extract the Pylon Overcharge sound from SC2 Co-op (via CascView) and place it in pylon_overcharge/.
-  #   Then uncomment this ability:
-  #   pylon_overcharge:
-  #     sound_sources: [pylon_overcharge]
-  {}
+  # Pylon Overcharge (Co-op): one of the Alarak commander's "Structure Overcharge" lines (pylon_overcharge/), with a
+  # cannon shot (pylon_overchargeFX/) starting 2 seconds into it (lines run 2.7-4.1 s, so it lands near the end).
+  # TODO: the shot is the SC1 Photon Cannon fire sound (phofir00, a placeholder picked by file name). Replace it with the
+  #   SC2 Photon Cannon attack sound, or the real Overcharge effect, once extracted.
+  pylon_overcharge:
+    sound_sources: [pylon_overcharge, pylon_overchargeFX]
+    playback: sequential
+    overlap_sources: [pylon_overchargeFX]
+    overlap_seconds: 2

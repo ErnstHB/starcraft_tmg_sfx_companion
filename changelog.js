@@ -3,7 +3,7 @@
 // One line per merged change, newest first: add the new entry at the TOP when a pull request is merged.
 // Keep titles short and written for players, not for developers.
 window.CHANGELOG = [
-    { date: '2026-12-01', title: 'Wave 4: Tal\'darim Pylon added (one card with a Khalai / Tal\'darim mode toggle)' },
+    { date: '2026-12-01', title: 'Wave 4: Tal\'darim Pylon added (one card with a Khalai / Tal\'darim mode toggle and a Pylon Overcharge button)' },
     { date: '2026-11-18', title: 'Wave 4: Firebat added (StarCraft I and StarCraft II sounds, with Fire Wall and Stimpack)' },
     { date: '2026-11-18', title: 'StarCraft I: Tassadar has an attack sound, Zerg burrow and unburrow use the original sounds, and the High Templar storm starts over a random Yes line' },
     { date: '2026-11-18', title: 'High Templar: Psionic Storm ends with the storm launch sound, overlapping the impact, and Attack now has a storm impact effect (StarCraft II)' },
